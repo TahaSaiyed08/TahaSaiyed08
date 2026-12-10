@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg"><img src="assets/profile-hero-light.svg" alt="Hi, I'm Taha Saiyed. Full-stack developer in Vancouver, BC. I build privacy-first tools for everyday admin. Next.js, TypeScript, Java, Spring Boot. Open to co-op and internship roles." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg"><img src="assets/profile-hero-light.svg" alt="Hi, I'm Taha Saiyed. Full-stack developer in Vancouver, BC. I build privacy-first tools for everyday admin. Next.js, TypeScript, Java, Spring Boot. Open to full-time and internship roles." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -24,22 +24,22 @@ const taha = {
   previously: "BCA @ Swarrnim University",
   builds:    ["full-stack web apps", "Android apps", "REST APIs"],
   caresAbout: ["privacy", "clean data models", "apps that do one job well"],
-  lookingFor: "co-op / internship: software, QA, data or IT support",
+  lookingFor: "full-time full-stack developer role or internship (graduating April 2027)",
   offline:   ["Pump Peak", "Evans Peak", "kayaking around Bowen Island"],
 };
 ```
 
-I like turning tedious admin, like tracking job applications or remembering when documents expire, into small, fast tools that don't ask for more of your data than they need. When I'm not shipping code or I'm usually on a trail somewhere in BC.
+I like turning tedious admin, like tracking job applications or remembering when documents expire, into small, fast tools that don't ask for more of your data than they need. When I'm not shipping code, I'm usually on a trail somewhere in BC.
 
 ### 🔭 Right now
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/currently-telemetry-dark.svg"><img src="assets/currently-telemetry-light.svg" alt="Right now: building LifeOS and adding its AI scanning pipeline; looking for a co-op or internship for my program; learning Docker, GitHub Actions and AWS." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/currently-telemetry-dark.svg"><img src="assets/currently-telemetry-light.svg" alt="Right now: looking for a full-time full-stack role or internship; building goal-to-done, a Claude Code plugin; maintaining Soma18 on Cloudflare Workers." width="100%"></picture>
 </p>
 
-- Building **[LifeOS](https://github.com/TahaSaiyed08/lifeos)**, adding its AI scanning pipeline
-- Looking for a **co-op or internship** for my program
-- Learning Docker, GitHub Actions and AWS
+- Looking for a **full-time full-stack role or internship** in Metro Vancouver (graduating April 2027)
+- Building **[goal-to-done](https://github.com/TahaSaiyed08/goal-to-done)**, a Claude Code plugin that proves a goal is finished with evidence for every item
+- Maintaining the **[Soma18](https://github.com/TahaSaiyed08/soma18-showcase)** site, store and member area on Cloudflare Workers
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-divider-dark.svg"><img src="assets/section-divider-light.svg" alt="" width="100%"></picture>
 
@@ -56,7 +56,7 @@ I like turning tedious admin, like tracking job applications or remembering when
   </tr>
 </table>
 
-**[Soma18](https://github.com/TahaSaiyed08/soma18-showcase):** I built and maintain the website, hosting and online store for Soma18. Live at [soma18.ca](https://soma18.ca).
+**[Soma18](https://github.com/TahaSaiyed08/soma18-showcase):** I built and maintain the website, hosting and online store for Soma18: serverless APIs on Cloudflare Workers (Hono, D1, R2), Stripe payments that only unlock after the server confirms them, and member-only video through expiring signed links. Live at [soma18.ca](https://soma18.ca).
 
 <table>
   <tr>
@@ -99,6 +99,28 @@ I like turning tedious admin, like tracking job applications or remembering when
         <li>Designed the startup's landing page</li>
         <li>Wrote 100 days of content scripts</li>
       </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/TahaSaiyed08/LOOP">📈 THESIS</a></h4>
+      <p>Daily stock and ETF research for first-time investors: a transparent 0 to 100 score, a bull case and a bear case for every pick, and an email when the news challenges your goal.</p>
+      <ul>
+        <li>1st prize, Investly Roadmap, and 3rd overall on the n8n track, LOOP Buildathon 2026</li>
+        <li>I built the backend, the n8n daily workflow, the data pipeline and the deployment</li>
+        <li>Ranking is plain math; AI only writes the explanations</li>
+      </ul>
+      <p><sub>Node.js · n8n · Gemini · Alpaca · Render</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/TahaSaiyed08/goal-to-done">✅ goal-to-done</a></h4>
+      <p>A Claude Code plugin: type a goal, approve one contract, and get working code with evidence for every item.</p>
+      <ul>
+        <li>Safety hook that blocks git push during a run</li>
+        <li>Before-and-after proof: 0 of 7 items passing before, 7 of 7 after, in a live run</li>
+        <li>Tested scripts, with an honest list of what has not been tested yet</li>
+      </ul>
+      <p><sub>Claude Code · Shell · Python</sub></p>
     </td>
   </tr>
 </table>
@@ -149,7 +171,7 @@ I like turning tedious admin, like tracking job applications or remembering when
 
 ### 🤝 Let’s connect
 
-I’m open to co-op and internship opportunities in software development, QA, data, and IT support.
+I’m open to full-time full-stack developer roles and internships.
 
 <p>
   <a href="https://www.linkedin.com/in/taha-saiyed/">Connect on LinkedIn</a> ·

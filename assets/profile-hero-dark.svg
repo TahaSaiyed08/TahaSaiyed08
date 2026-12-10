@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="t d">
 <title id="t">Hi, I am Taha Saiyed</title>
-<desc id="d">Hi, I'm Taha Saiyed. Full-stack developer in Vancouver, BC. Rotating lines: I build privacy-first tools for everyday admin. Next.js, TypeScript, Java, Spring Boot. Open to co-op and internship roles. Behind the text, a grid with connected points and small lights moving along the lines.</desc>
+<desc id="d">Hi, I'm Taha Saiyed. Full-stack developer in Vancouver, BC. Rotating lines: I build privacy-first tools for everyday admin. Next.js, TypeScript, Java, Spring Boot. Open to full-time and internship roles. Behind the text, a grid with connected points and small lights moving along the lines.</desc>
 <style>
 .sans{font-family:-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif}
 .mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}
@@ -39,7 +39,7 @@
 <text class="sans nm" x="56" y="140" font-size="72" font-weight="700" letter-spacing="-2.4" fill="#E8EAE5">Taha Saiyed</text>
 <text class="sans" x="60" y="184" font-size="22" font-weight="500" fill="#E8EAE5">Full-stack developer in Vancouver, BC</text>
 <rect x="60" y="238" width="300" height="1" fill="#2A3742"/><rect class="fil" x="60" y="237.5" width="300" height="2" rx="1" fill="#F0B33C"/>
-<text class="mono tk tk0" x="60" y="222" font-size="16" letter-spacing="0.3" fill="#5FC2C6">I build privacy-first tools for everyday admin</text><text class="mono tk tk1" x="60" y="222" font-size="16" letter-spacing="0.3" fill="#5FC2C6">Next.js · TypeScript · Java · Spring Boot</text><text class="mono tk tk2" x="60" y="222" font-size="16" letter-spacing="0.3" fill="#5FC2C6">Open to co-op and internship roles</text></g>
+<text class="mono tk tk0" x="60" y="222" font-size="16" letter-spacing="0.3" fill="#5FC2C6">I build privacy-first tools for everyday admin</text><text class="mono tk tk1" x="60" y="222" font-size="16" letter-spacing="0.3" fill="#5FC2C6">Next.js · TypeScript · Java · Spring Boot</text><text class="mono tk tk2" x="60" y="222" font-size="16" letter-spacing="0.3" fill="#5FC2C6">Open to full-time and internship roles</text></g>
 <rect x="0.5" y="0.5" width="1199" height="279" rx="12" fill="none" stroke="#2A3742"/>
 <rect x="14" y="0.5" width="1172" height="1" fill="url(#spec)"/>
 </svg>
